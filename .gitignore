@@ -35,3 +35,13 @@
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# SolarGuard
+!db/schema.sql
+node_modules/
+uploads/
+dist/
+.env
+build/
+.gradle/
+local.properties

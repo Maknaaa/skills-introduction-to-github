@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">سولار جارد</string>
+    <string name="login">تسجيل الدخول</string><string name="email">البريد الإلكتروني</string><string name="password">كلمة المرور</string>
+    <string name="biometric_login">الدخول بالبصمة / الوجه</string>
+    <string name="dashboard">لوحة المعلومات</string><string name="tickets">البلاغات</string><string name="checklists">الصيانة الوقائية</string><string name="parts">قطع الغيار</string>
+    <string name="my_open_tickets">بلاغاتي المفتوحة</string><string name="todays_preventive">مهام الصيانة الوقائية اليوم</string><string name="critical_alerts">تنبيهات حرجة</string>
+    <string name="new_ticket">بلاغ جديد</string><string name="close_ticket">إغلاق البلاغ</string><string name="title">العنوان</string><string name="description">الوصف</string>
+    <string name="priority">الأولوية</string><string name="critical">حرج</string><string name="high">عالٍ</string><string name="medium">متوسط</string><string name="low">منخفض</string>
+    <string name="sla_on_time">في الوقت</string><string name="sla_at_risk">معرّض للخطر</string><string name="sla_breached">متأخر</string>
+    <string name="root_cause">السبب الجذري</string><string name="corrective_action">الإجراء التصحيحي</string><string name="save">حفظ</string>
+    <string name="sync_now">مزامنة الآن</string><string name="pending_changes">%1$d تغييرات بانتظار المزامنة</string><string name="last_sync">آخر مزامنة: %1$s</string><string name="offline_mode">بدون اتصال – التغييرات محفوظة على الجهاز</string>
+    <string name="request_part">طلب قطعة غيار</string><string name="quantity">الكمية</string><string name="justification">المبرر</string>
+    <string name="capture_photo">صورة (مع الموقع الجغرافي)</string><string name="signature">توقيع مسؤول المنشأة</string><string name="clear">مسح</string>
+    <string name="record_reading">تسجيل قراءة</string>
+    <string name="notif_critical">بلاغ حرج جديد</string><string name="notif_sla">تحذير من اتفاقية مستوى الخدمة</string>
+</resources>

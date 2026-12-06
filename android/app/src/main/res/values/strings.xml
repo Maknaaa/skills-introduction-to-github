@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SolarGuard</string>
+    <string name="login">Sign in</string><string name="email">Email</string><string name="password">Password</string>
+    <string name="biometric_login">Unlock with fingerprint / face</string>
+    <string name="dashboard">Dashboard</string><string name="tickets">Tickets</string><string name="checklists">Preventive</string><string name="parts">Spare parts</string>
+    <string name="my_open_tickets">My open tickets</string><string name="todays_preventive">Today\'s preventive tasks</string><string name="critical_alerts">Critical alerts</string>
+    <string name="new_ticket">New ticket</string><string name="close_ticket">Close ticket</string><string name="title">Title</string><string name="description">Description</string>
+    <string name="priority">Priority</string><string name="critical">Critical</string><string name="high">High</string><string name="medium">Medium</string><string name="low">Low</string>
+    <string name="sla_on_time">On time</string><string name="sla_at_risk">At risk</string><string name="sla_breached">Breached</string>
+    <string name="root_cause">Root cause</string><string name="corrective_action">Corrective action</string><string name="save">Save</string>
+    <string name="sync_now">Sync now</string><string name="pending_changes">%1$d changes waiting to sync</string><string name="last_sync">Last sync: %1$s</string><string name="offline_mode">Offline – changes are saved on this device</string>
+    <string name="request_part">Request spare part</string><string name="quantity">Quantity</string><string name="justification">Justification</string>
+    <string name="capture_photo">Photo (geo-tagged)</string><string name="signature">Facility focal point signature</string><string name="clear">Clear</string>
+    <string name="record_reading">Record reading</string>
+    <string name="notif_critical">New critical ticket</string><string name="notif_sla">SLA warning</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.SolarGuard" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1B4F72</item>
+    </style>
+</resources>
